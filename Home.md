@@ -10,4 +10,4 @@ Minecraft Datapack for JE v1.21.5
 
 ## 編集者向け
 
-- [アイテムの追加方法](https://github.com/The-Chicken-Empire/fatal-pvp.wiki/add_item)
+- [アイテムの追加方法](https://github.com/The-Chicken-Empire/fatal-pvp/wiki/add_item)
