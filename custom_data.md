@@ -33,6 +33,8 @@ critical chance% ダメージ二倍
   ### maxeng  
 最大充電 これ使って発動するabilityとかあるんじゃね  
 
+全部数値分?bで指定どうぞ
+
  ## id  
   ### weapon  
   ### magic  
