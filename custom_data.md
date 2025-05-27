@@ -1,36 +1,39 @@
 # cpvp
 
- ## stats  
-  ### maxhp  
-  ### maxmp  
+ ## regularitem  
+通常アイテムタグ
+ ## stats 
+ ### 部位(mainhand,offhand,perk,helmet,chestplate,leggings,boots)
+  #### maxhp  
+  #### maxmp  
 数値  
-  ### mr
+  #### mr
 マナ回復+%  
-  ### normaldef  
+  #### normaldef  
 物理防御  
-  ### magicdef  
+  #### magicdef  
 魔法防御  
-  ### meleedef  
+  #### meleedef  
 近接防御  
-  ### rangedef  
+  #### rangedef  
 遠距離防御  
-  ### speed  
+  #### speed  
 移動速度+%  
-  ### vit  
+  #### vit  
 回復力+%  
-  ### normaldmg  
+  #### normaldmg  
 物理火力  
-  ### magicdmg  
+  #### magicdmg  
 魔法火力  
-  ### meleedmg  
+  #### meleedmg  
 近接火力  
-  ### rangedmg  
+  #### rangedmg  
 遠距離火力  
-  ### cc  
+  #### cc  
 critical chance% ダメージ二倍  
-  ### agi  
+  #### agi  
 回避率% ダメージ無効  
-  ### maxeng  
+  #### maxeng  
 最大充電 これ使って発動するabilityとかあるんじゃね  
 
 全部数値分?bで指定どうぞ
