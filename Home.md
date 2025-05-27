@@ -17,3 +17,4 @@ Minecraft Datapack for JE v1.21.5
 - [damage計算](https://github.com/The-Chicken-Empire/fatal-pvp/wiki/damagecalc)
 - [GUIの追加方法(別ページ)](https://github.com/The-Chicken-Empire/GUI-Maker/wiki)
 - [クールタイムの実装について](https://github.com/The-Chicken-Empire/fatal-pvp/wiki/cooltime)
+- [アイテムの生成について](https://github.com/The-Chicken-Empire/fatal-pvp/wiki/item-creation)
