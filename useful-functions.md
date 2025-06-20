@@ -1,0 +1,1 @@
+system:inventoryrefill  インベントリ内にあるcpvpのdataが付いているアイテムを全て入手時の状態に戻す  
