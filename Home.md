@@ -19,4 +19,4 @@ Minecraft Datapack for JE v1.21.5
 - [クールタイムの実装について](https://github.com/The-Chicken-Empire/fatal-pvp/wiki/cooltime)
 - [アイテムの生成について](https://github.com/The-Chicken-Empire/fatal-pvp/wiki/item-creation)
 - [便利function](https://github.com/The-Chicken-Empire/fatal-pvp/wiki/useful-functions)
-- [custom_model_dataの話] (https://github.com/The-Chicken-Empire/fatal-pvp/wiki/custom_model_data)
+- [custom_model_dataの話](https://github.com/The-Chicken-Empire/fatal-pvp/wiki/custom_model_data)
