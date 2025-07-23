@@ -8,6 +8,6 @@ custom model data
 601~ legg  
 701~ boots  
 801~ gun  
-901~food  
+901~ food  
 1001~ star  
 マイナスはitemdisplay用で基本itemidと同じで　一つのitemで二つ以上作りたい場合item分けて  
